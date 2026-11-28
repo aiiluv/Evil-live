@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c36areqkfsc3b"]
+
+[ext_resource type="AudioStream" uid="uid://bl3wgpbmtsmml" path="res://assets/sound/dualscreennerd-celesta-amp-chill-133376.mp3" id="1_f8x3a"]
+
+[node name="Bgm" type="AudioStreamPlayer2D" unique_id=1993709215]
+stream = ExtResource("1_f8x3a")
+autoplay = true

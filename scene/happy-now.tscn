@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cmwo2fqpn1ct7"]
+
+[ext_resource type="VideoStream" uid="uid://dhmc8wfo5qpmo" path="res://assets/video/bounce back - ending.ogv" id="1_hwqcx"]
+[ext_resource type="Script" uid="uid://cuqek0j3phfe5" path="res://script/button_skip.gd" id="2_rq5bq"]
+
+[node name="HappyNow" type="Node2D" unique_id=1745012123]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1692660847]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CanvasLayer" unique_id=1219426834]
+offset_left = 100.0
+offset_top = 46.0
+offset_right = 2020.0
+offset_bottom = 1126.0
+scale = Vector2(0.5, 0.5)
+stream = ExtResource("1_hwqcx")
+autoplay = true
+
+[node name="ButtonBack" type="Button" parent="CanvasLayer" unique_id=909552172]
+offset_left = 799.0
+offset_top = 513.0
+offset_right = 1106.0
+offset_bottom = 611.0
+theme_override_font_sizes/font_size = 40
+text = "Skip"
+script = ExtResource("2_rq5bq")
+
+[connection signal="pressed" from="CanvasLayer/ButtonBack" to="CanvasLayer/ButtonBack" method="_on_pressed"]

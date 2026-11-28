@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://b6j3h3mspgkhk" path="res://assets/bg/bg (1).png" id="1_xdgq8"]
 [ext_resource type="Texture2D" uid="uid://2gvif7yy82x4" path="res://assets/sprite/player.png" id="2_osy0p"]
+[ext_resource type="FontFile" uid="uid://dhhuqpdbwnjqi" path="res://assets/font/Lobster-Regular.ttf" id="3_u4okq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xdgq8"]
 
 [node name="End" type="Node2D" unique_id=1562239530]
 
@@ -18,5 +21,19 @@ grow_vertical = 2
 texture = ExtResource("1_xdgq8")
 
 [node name="Player" type="Sprite2D" parent="CanvasLayer/CanvasLayer/TextureRect" unique_id=2037656187]
-position = Vector2(583, 418)
+position = Vector2(246, 408)
+scale = Vector2(2, 2)
 texture = ExtResource("2_osy0p")
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer" unique_id=620912153]
+offset_left = 596.0
+offset_top = 132.0
+offset_right = 982.0
+offset_bottom = 285.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_u4okq")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxTexture_xdgq8")
+text = "Thanks for being
+ in my side ^^"
